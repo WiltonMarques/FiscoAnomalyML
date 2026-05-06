@@ -1,0 +1,12 @@
+# Ignora as credenciais reais do banco de dados
+db_config.json
+
+# Ignora pastas de ambiente virtual e cache do Python
+__pycache__/
+venv/
+env/
+.env
+
+# Ignora arquivos de sistema do Windows/Mac
+.DS_Store
+Thumbs.db
